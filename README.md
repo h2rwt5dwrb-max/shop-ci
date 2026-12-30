@@ -43,3 +43,4 @@ cd 내작업/day18_CI/day18_02_shop_ci
 ## 데이터 출처
 
 상품과 사진은 어제와 같은 [Amazon Berkeley Objects](https://amazon-berkeley-objects.s3.amazonaws.com/index.html)(Amazon.com 제공, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))입니다. 상품 이름은 짧은 한국어로 고쳤고, 재고와 회원, 주문은 연습용 샘플 데이터입니다.
+PR에서 자동 검사가 실행되는 과정을 실습합니다.
